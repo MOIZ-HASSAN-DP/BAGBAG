@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BagBag E-commerce | Official Website</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm main-nav">
+            <div class="container-fluid">
+                
+                <a class="navbar-brand" href="#">
+                    <img src="./img/logo/Gemini_Generated_Image_591ipn591ipn591i.png" alt="BagBag Official Logo" class="site-logo-img">
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#men">Men</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#women">Women</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#brands">Brands</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact Us / Queries</a></li>
+                    </ul>
+                    <ul class="navbar-nav d-lg-none">
+                         <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                         <li class="nav-item"><a class="nav-link" href="#sitemap">Site Map</a></li>
+                    </ul>
+                </div>
+
+                <div class="d-flex align-items-center">
+                    <div class="input-group me-2 d-none d-md-flex" style="width: 200px;">
+                        <input type="text" class="form-control form-control-sm" placeholder="Search...">
+                        <button class="btn btn-outline-secondary btn-sm" type="button"><i class="bi bi-search"></i></button>
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary btn-sm contact-btn">
+                        <i class="bi bi-telephone"></i> Contact
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="py-5 hero-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6 text-center text-md-start mb-4 mb-md-0">
+                        <h1 class="display-4 fw-bold">Your Perfect Bag Awaits</h1>
+                        <p class="lead">Style meets utility in our latest collection. **Free shipping on all orders over $75!**</p>
+                        <a href="#men" class="btn btn-dark btn-lg mt-3">Shop Men's</a>
+                        <a href="#women" class="btn btn-outline-dark btn-lg mt-3 ms-2">Shop Women's</a>
+                        
+                        <button class="btn btn-secondary btn-lg mt-3 ms-2 download-btn" type="button" onclick="downloadCatalog()">
+                            <i class="bi bi-download"></i> Download Catalog (PDF/DOC)
+                        </button>
+                    </div>
+                    <div class="col-md-6 text-center">
+                        
+                        <img src="./img/james-ree-ZmeFtu11Hpc-unsplash.jpg" class="img-fluid rounded shadow-lg hero-img" alt="Featured Bag Collection">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="men" class="container py-5 product-section has-bg">
+            <h2 class="text-center mb-5 section-title">---( Men's Collection )---</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4" id="men-product-list">
+                <div class="col">
+                    <div class="card h-100 shadow-sm product-card">
+                        <img src="./img/menproducts/men_traveler_backpack.jpg" class="card-img-top card-image" alt="Men's Backpack">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">The Traveler Backpack</h5>
+                            <p class="card-text text-muted small mb-2">Category: Backpack | Brand: Roam</p>
+                            <span class="fs-4 fw-bolder text-danger mt-auto product-price">$85.00</span>
+                            <button class="btn btn-dark mt-3 order-btn" 
+                                data-bs-toggle="modal" 
+                                data-bs-target="#orderModal"
+                                data-product-name="Traveler Backpack"
+                                data-product-price="85.00"
+                                data-product-category="Backpack"
+                                data-product-img="./img/menproducts/men_traveler_backpack.jpg">
+                                <i class="bi bi-cart-fill me-2"></i> Quick View & Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm product-card">
+                        <img src="./img/menproducts/men_messenger_sling.jpg" class="card-img-top card-image" alt="Messenger Bag">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Urban Messenger Sling</h5>
+                            <p class="card-text text-muted small mb-2">Category: Sling Bag | Brand: Apex</p>
+                            <span class="fs-4 fw-bolder text-danger mt-auto product-price">$55.50</span>
+                            <button class="btn btn-dark mt-3 order-btn" 
+                                data-bs-toggle="modal" 
+                                data-bs-target="#orderModal"
+                                data-product-name="Urban Messenger Sling"
+                                data-product-price="55.50"
+                                data-product-category="Sling Bag"
+                                data-product-img="./img/menproducts/men_messenger_sling.jpg">
+                                <i class="bi bi-cart-fill me-2"></i> Quick View & Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm product-card">
+                        <img src="./img/menproducts/men_gym_duffel.jpg" class="card-img-top card-image" alt="Duffel Bag">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Gym Master Duffel</h5>
+                            <p class="card-text text-muted small mb-2">Category: Duffel | Brand: FitGear</p>
+                            <span class="fs-4 fw-bolder text-danger mt-auto product-price">$65.00</span>
+                            <button class="btn btn-dark mt-3 order-btn" 
+                                data-bs-toggle="modal" 
+                                data-bs-target="#orderModal"
+                                data-product-name="Gym Master Duffel"
+                                data-product-price="65.00"
+                                data-product-category="Duffel"
+                                data-product-img="./img/menproducts/men_gym_duffel.jpg">
+                                <i class="bi bi-cart-fill me-2"></i> Quick View & Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm product-card">
+                        <img src="./img/menproducts/men_executive_briefcase.jpg" class="card-img-top card-image" alt="Briefcase">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Executive Briefcase</h5>
+                            <p class="card-text text-muted small mb-2">Category: Bags (Professional) | Brand: Lux</p>
+                            <span class="fs-4 fw-bolder text-danger mt-auto product-price">$150.00</span>
+                            <button class="btn btn-dark mt-3 order-btn" 
+                                data-bs-toggle="modal" 
+                                data-bs-target="#orderModal"
+                                data-product-name="Executive Briefcase"
+                                data-product-price="150.00"
+                                data-product-category="Bags (Professional)"
+                                data-product-img="./img/menproducts/men_executive_briefcase.jpg">
+                                <i class="bi bi-cart-fill me-2"></i> Quick View & Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="women" class="container py-5 product-section has-bg">
+            <h2 class="text-center mb-5 section-title">---( Women's Collection )---</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4" id="women-product-list">
+                <div class="col">
+                    <div class="card h-100 shadow-sm product-card">
+                        <img src="./img/womenproducts/women_leather_handbag.jpg" class="card-img-top card-image" alt="Elegant Handbag">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Elegant Leather Handbag</h5>
+                            <p class="card-text text-muted small mb-2">Category: Handbag | Brand: Chic</p>
+                            <span class="fs-4 fw-bolder text-danger mt-auto product-price">$120.99</span>
+                            <button class="btn btn-dark mt-3 order-btn" 
+                                data-bs-toggle="modal" 
+                                data-bs-target="#orderModal"
+                                data-product-name="Elegant Leather Handbag"
+                                data-product-price="120.99"
+                                data-product-category="Handbag"
+                                data-product-img="./img/womenproducts/women_leather_handbag.jpg">
+                                <i class="bi bi-cart-fill me-2"></i> Quick View & Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm product-card">
+                        <img src="./img/womenproducts/women_canvas_tote.jpg" class="card-img-top card-image" alt="Canvas Tote">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Everyday Canvas Tote</h5>
+                            <p class="card-text text-muted small mb-2">Category: Tote Bag | Brand: EcoBag</p>
+                            <span class="fs-4 fw-bolder text-danger mt-auto product-price">$45.00</span>
+                            <button class="btn btn-dark mt-3 order-btn" 
+                                data-bs-toggle="modal" 
+                                data-bs-target="#orderModal"
+                                data-product-name="Everyday Canvas Tote"
+                                data-product-price="45.00"
+                                data-product-category="Tote Bag"
+                                data-product-img="./img/womenproducts/women_canvas_tote.jpg">
+                                <i class="bi bi-cart-fill me-2"></i> Quick View & Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm product-card">
+                        <img src="./img/womenproducts/women_mini_crossbody.jpg" class="card-img-top card-image" alt="Crossbody">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Mini Crossbody Bag</h5>
+                            <p class="card-text text-muted small mb-2">Category: Crossbody | Brand: Sparkle</p>
+                            <span class="fs-4 fw-bolder text-danger mt-auto product-price">$39.99</span>
+                            <button class="btn btn-dark mt-3 order-btn" 
+                                data-bs-toggle="modal" 
+                                data-bs-target="#orderModal"
+                                data-product-name="Mini Crossbody Bag"
+                                data-product-price="39.99"
+                                data-product-category="Crossbody"
+                                data-product-img="./img/womenproducts/women_mini_crossbody.jpg">
+                                <i class="bi bi-cart-fill me-2"></i> Quick View & Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm product-card">
+                        <img src="./img/womenproducts/women_travel_satchel.jpg" class="card-img-top card-image" alt="Women's Travel Bag">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Weekend Travel Satchel</h5>
+                            <p class="card-text text-muted small mb-2">Category: Travel | Brand: Voyager</p>
+                            <span class="fs-4 fw-bolder text-danger mt-auto product-price">$95.00</span>
+                            <button class="btn btn-dark mt-3 order-btn" 
+                                data-bs-toggle="modal" 
+                                data-bs-target="#orderModal"
+                                data-product-name="Weekend Travel Satchel"
+                                data-product-price="95.00"
+                                data-product-category="Travel"
+                                data-product-img="./img/womenproducts/women_travel_satchel.jpg">
+                                <i class="bi bi-cart-fill me-2"></i> Quick View & Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="container py-5 about-section">
+            <h2 class="text-center mb-4 section-title">---( About BagBag )---</h2>
+            <p class="text-center lead">We are dedicated to providing high-quality, stylish, and functional bags for every occasion. Our mission is to blend durability with modern design.</p>
+            
+            <hr class="my-5 testimonial-divider">
+
+            <h3 class="text-center mb-4 section-title">---( Customer Love )---</h3>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                    <div class="p-4 rounded shadow-sm review-card">
+                        <div class="d-flex justify-content-center mb-2 text-warning">
+                             <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="fst-italic text-center small text-muted">
+                            "The quality is exceptional! My new backpack handles everything I throw at it, and the minimal design is exactly what I was looking for. Fast shipping too."
+                        </p>
+                        <p class="text-end fw-bold mb-0">- Alex R.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="p-4 rounded shadow-sm review-card">
+                        <div class="d-flex justify-content-center mb-2 text-warning">
+                             <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="fst-italic text-center small text-muted">
+                            "I bought the Everyday Canvas Tote and it's perfect for work. It holds my laptop and lunch without feeling bulky. Five stars for durability and style."
+                        </p>
+                        <p class="text-end fw-bold mb-0">- Jenna B.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="p-4 rounded shadow-sm review-card">
+                        <div class="d-flex justify-content-center mb-2 text-warning">
+                             <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                        </div>
+                        <p class="fst-italic text-center small text-muted">
+                            "Great briefcase, very professional look. Took one star off because it arrived a day later than estimated, but the product itself is top-tier."
+                        </p>
+                        <p class="text-end fw-bold mb-0">- Michael P.</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="brands" class="container py-5 brands-section">
+            <h2 class="text-center mb-5 section-title">---( Trusted Brands )---</h2>
+            <div class="row text-center align-items-center justify-content-center g-4">
+                <div class="col-6 col-md-3"><img src="./img/brands name/premium_photo-1668902224245-0f09f90a7a15.jpg" alt="Brand A Logo" class="img-fluid brand-logo"></div>
+                <div class="col-6 col-md-3"><img src="./img/brands name/premium_photo-1669075651653-e2679a96eded.jpg" alt="Brand B Logo" class="img-fluid brand-logo"></div>
+                <div class="col-6 col-md-3"><img src="./img/brands name/premium_photo-1669075651892-ad3b64f2145c.jpg" alt="Brand C Logo" class="img-fluid brand-logo"></div>
+                <div class="col-6 col-md-3"><img src="./img/brands name/premium_photo-1669077046748-6eabc790b495.jpg" alt="Brand D Logo" class="img-fluid brand-logo"></div>
+            </div>
+        </section>
+
+        <section id="gallery" class="container-fluid py-5 gallery-section">
+            <div class="container">
+                <h2 class="text-center mb-5 section-title"> Bag Style Gallery</h2>
+                <div class="row g-3">
+                    <div class="col-lg-3 col-md-6"><img src="./img/gellery/photo-1571273260782-bab4699dde20.jpg" class="img-fluid rounded shadow-lg gallery-item" alt="Gallery Image 1"></div>
+                    <div class="col-lg-3 col-md-6"><img src="./img/gellery/photo-1641943093217-4a40b4e92a50.jpg" class="img-fluid rounded shadow-lg gallery-item" alt="Gallery Image 2"></div>
+                    <div class="col-lg-3 col-md-6"><img src="./img/gellery/Follow @SlayinQueens for more poppin pins ❤️⚡️✨.jpeg" class="img-fluid rounded shadow-lg gallery-item" alt="Gallery Image 3"></div>
+                    <div class="col-lg-3 col-md-6"><img src="./img/gellery/photo-1710144011648-f114544a1ac5.jpg" class="img-fluid rounded shadow-lg gallery-item" alt="Gallery Image 4"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="container py-5 contact-section">
+            <h2 class="text-center mb-5 section-title"> Contact Us & Feedback</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <h4 class="mb-3">Send Us a Message or Feedback</h4>
+                    <form>
+                        <div class="mb-3"><input type="text" class="form-control" placeholder="Name" required></div>
+                        <div class="mb-3"><input type="email" class="form-control" placeholder="Email" required></div>
+                        <div class="mb-3"><textarea class="form-control" rows="4" placeholder="Your Message/Feedback/Query" required></textarea></div>
+                        <button type="submit" class="btn btn-dark">Submit Feedback</button>
+                    </form>
+                    <div class="mt-5">
+                         <h4 class="mb-3">Our Contact Details</h4>
+                         <p class="mb-1 fw-bold">Reach Us:</p>
+                         <p class="mb-1"><i class="bi bi-envelope-fill me-2 text-dark"></i> **Email:** support@bagbag.com</p>
+                         <p class="mb-1"><i class="bi bi-phone-fill me-2 text-dark"></i> **Phone:** +92 3XX-XXXXXXX</p>
+                         <p class="mb-1"><i class="bi bi-clock-fill me-2 text-dark"></i> **Hours:** Mon - Fri, 9:00 AM - 5:00 PM</p>
+                     </div>
+                </div>
+
+                <div class="col-md-6">
+                     <h4 class="mb-3">Find Our Location</h4>
+                    <div class="ratio ratio-4x3 shadow-lg map-embed">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3401.76997415494!2d74.2987823759972!3d31.51737397420556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39190306385d304f%3A0x6b77209930f9a265!2sAptech%20Computer%20Education%20(Johar%20Town)!5e0!3m2!1sen!2s!4v1700941908208!5m2!1sen!2s"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                    <p class="mt-3 small text-muted">Our HQ: Aptech Johar Town, Lahore</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="position-fixed top-0 end-0 p-3" style="z-index: 1050;">
+            <div id="liveToast" class="toast align-items-center text-white bg-dark border-0 success-toast" role="alert" aria-live="assertive" aria-atomic="true" data-bs-delay="3000">
+                <div class="d-flex">
+                    <div class="toast-body">
+                        <i class="bi bi-check-circle-fill me-2"></i> <span id="toast-message">Item added successfully!</span>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="orderModal" tabindex="-1" aria-labelledby="orderModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="orderModalLabel">Quick View: <span id="modal-product-name"></span></h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="row">
+                <div class="col-md-5">
+                    <img id="modal-product-img" src="" class="img-fluid rounded" alt="Product Image">
+                </div>
+                <div class="col-md-7">
+                    <p class="text-muted mb-1">Category: <span id="modal-product-category"></span></p>
+                    <h3 class="fw-bold text-danger"><span id="modal-product-price"></span></h3>
+                    <p>
+                        **Details:** A high-quality, durable bag featuring multiple compartments and reinforced stitching. Perfect for daily use or travel. Available in three colors (select option below).
+                    </p>
+                    <hr>
+                    <div class="mb-3">
+                        <label for="quantitySelect" class="form-label">Quantity:</label>
+                        <select class="form-select w-50" id="quantitySelect">
+                            <option value="1" selected>1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="colorSelect" class="form-label">Color:</label>
+                        <select class="form-select w-50" id="colorSelect">
+                            <option selected>Black</option>
+                            <option>Brown</option>
+                            <option>Navy Blue</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-dark" id="final-order-button">
+                <i class="bi bi-bag-check-fill me-2"></i> Add to Cart Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="py-5 site-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <a href="#" class="text-decoration-none d-flex align-items-center mb-3">
+                        <img src="./img/logo/Gemini_Generated_Image_52ks2o52ks2o52ks.png" alt="BagBag Official Logo" class="site-logo-img me-2">
+                    </a>
+                    <p class="small text-white-50">
+                        Your one-stop destination for premium bags. Style meets utility in every stitch.
+                    </p>
+                    <p class="small">
+                         <i class="bi bi-geo-alt-fill me-2"></i> Aptech Johar Town, Lahore
+                    </p>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <h5 class="mb-3 fw-bold">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-white-50 text-decoration-none small">Home</a></li>
+                        <li><a href="#men" class="text-white-50 text-decoration-none small">Men's Collection</a></li>
+                        <li><a href="#women" class="text-white-50 text-decoration-none small">Women's Collection</a></li>
+                        <li><a href="#brands" class="text-white-50 text-decoration-none small">Brands</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <h5 class="mb-3 fw-bold">Information</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#about" class="text-white-50 text-decoration-none small">About Us</a></li>
+                        <li><a href="#contact" class="text-white-50 text-decoration-none small">Feedback / Queries</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none small" id="sitemap">Site Map</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none small">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3 fw-bold">Get In Touch</h5>
+                    <p class="small text-white-50">
+                        <i class="bi bi-envelope-fill me-2"></i> support@bagbag.com
+                    </p>
+                    <p class="small text-white-50">
+                        <i class="bi bi-phone-fill me-2"></i> +92 3XX-XXXXXXX
+                    </p>
+                    <div class="mt-3">
+                        <a href="#" class="text-white mx-2"><i class="bi bi-facebook fs-4"></i></a>
+                        <a href="#" class="text-white mx-2"><i class="bi bi-twitter fs-4"></i></a>
+                        <a href="#" class="text-white mx-2"><i class="bi bi-instagram fs-4"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="text-center small text-white-50 pt-2">
+                © 2025 BagBag. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>

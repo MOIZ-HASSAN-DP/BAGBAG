@@ -1,0 +1,264 @@
+/* ---------------------------------- */
+/* 1. SETUP & TYPOGRAPHY */
+/* ---------------------------------- */
+:root {
+    --primary-color: #333333;
+    /* Dark Gray / Black for main elements */
+    --secondary-color: #6c757d;
+    /* Medium Gray for secondary text/borders */
+    --light-bg: #f5f5f5;
+    /* Light Gray for alternating sections */
+    --white-bg: #ffffff;
+    /* Pure White */
+    --accent-color: #ffc107;
+    /* Warning yellow for stars/accents */
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--primary-color);
+    background-color: var(--white-bg);
+    line-height: 1.6;
+}
+
+.section-title {
+    font-weight: 700;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ---------------------------------- */
+/* 2. HEADER & NAVIGATION */
+/* ---------------------------------- */
+.main-nav {
+    background-color: var(--white-bg) !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.site-logo-img {
+    height: 80px;
+    width: auto;
+    object-fit: contain;
+}
+
+.nav-link {
+    font-weight: 500;
+    margin: 0 5px;
+    color: var(--primary-color);
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+.nav-link:hover,
+.nav-item .active {
+    color: var(--primary-color) !important;
+    border-bottom: 3px solid var(--primary-color);
+    padding-bottom: 5px;
+}
+
+/* Update Contact Button to be dark */
+.contact-btn {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+}
+
+/* ---------------------------------- */
+/* 3. HOME & BACKGROUNDS */
+/* ---------------------------------- */
+.hero-section {
+    /* Subtle grey gradient */
+    background: linear-gradient(135deg, var(--white-bg), var(--light-bg));
+    border-bottom: 3px solid var(--primary-color);
+}
+
+.hero-section .hero-img {
+    max-height: 350px;
+    width: auto;
+}
+
+/* Styling for buttons using Bootstrap's .btn-dark */
+.btn-dark {
+    transition: transform 0.2s, box-shadow 0.2s;
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+}
+
+.btn-dark:hover {
+    background-color: black !important;
+    border-color: black !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.btn-outline-dark {
+    color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+}
+
+.btn-outline-dark:hover {
+    color: var(--white-bg) !important;
+    background-color: var(--primary-color) !important;
+}
+
+/* Alternating background for sections */
+#men,
+#about,
+#contact {
+    background-color: var(--white-bg);
+}
+
+#women,
+#brands {
+    background-color: var(--light-bg);
+}
+
+
+/* Background Image Style */
+.has-bg {
+    background-image: url('./img/logo/Gemini_Generated_Image_591ipn591ipn591i.png');
+    background-repeat: repeat;
+    background-size: 200px;
+    background-attachment: fixed;
+    position: relative;
+    z-index: 1;
+}
+
+.has-bg::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.9);
+    /* White overlay with 90% opacity */
+    z-index: -1;
+}
+
+/* ---------------------------------- */
+/* 4. PRODUCT CARDS (MEN & WOMEN) */
+/* ---------------------------------- */
+.product-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    border-bottom: 3px solid var(--light-bg);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+.card-image {
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.product-price {
+    /* Keep price standout color, but maybe a softer red */
+    color: #cc0000 !important;
+}
+
+/* ---------------------------------- */
+/* 5. ABOUT SECTION & REVIEWS */
+/* ---------------------------------- */
+
+.testimonial-divider {
+    border-top: 1px solid var(--light-bg);
+}
+
+.review-card {
+    background-color: var(--light-bg);
+    border: 1px solid #e0e0e0;
+    transition: box-shadow 0.3s;
+    height: 100%;
+    /* Ensures all cards are the same height */
+}
+
+.review-card:hover {
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+.text-warning {
+    /* Override Bootstrap yellow to ensure it's defined against the B/W theme */
+    color: var(--accent-color) !important;
+}
+
+
+/* ---------------------------------- */
+/* 6. BRANDS SECTION */
+/* ---------------------------------- */
+.brand-logo {
+    opacity: 0.5;
+    transition: opacity 0.4s ease, transform 0.3s;
+    filter: grayscale(100%);
+    max-height: 150px;
+}
+
+.brand-logo:hover {
+    opacity: 1;
+    filter: grayscale(0%);
+    transform: scale(1.05);
+}
+
+/* ---------------------------------- */
+/* 7. GALLERY SECTION */
+/* ---------------------------------- */
+.gallery-section {
+    background-color: var(--primary-color);
+    /* Dark gray/black background */
+    color: var(--white-bg);
+}
+
+.gallery-section .section-title {
+    color: var(--white-bg);
+}
+
+.gallery-item {
+    border: 3px solid #555;
+    transition: border 0.3s, transform 0.3s;
+}
+
+.gallery-item:hover {
+    border: 30px solid var(--white-bg);
+    transform: scale(1.02);
+}
+
+/* ---------------------------------- */
+/* 8. FOOTER */
+/* ---------------------------------- */
+.site-footer {
+    background-color:#272626 !important;
+    color: var(--white-bg) !important;
+    border-top: 5px solid var(--secondary-color);
+}
+
+.site-footer a {
+    color: #cccccc !important;
+}
+
+.site-footer .site-logo {
+    color: var(--white-bg) !important;
+    font-weight: 800;
+    border-radius: 50px;
+}
+
+.site-footer i.bi {
+    color: var(--secondary-color);
+    /* Use gray for subtle icons */
+}
+
+/* ---------------------------------- */
+/* 9. RESPONSIVE ADJUSTMENTS */
+/* ---------------------------------- */
+@media (max-width: 767.98px) {
+    .d-flex.align-items-center {
+        width: 100%;
+        justify-content: center;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+}
